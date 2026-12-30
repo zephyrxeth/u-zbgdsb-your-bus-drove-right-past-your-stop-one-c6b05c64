@@ -1,0 +1,2 @@
+import os; d = os.environ.get('MAKEFUN_OUTPUT_DIR', '/output'); os.makedirs(d, exist_ok=True); s = "The bus drove past my stop with such confidence I almost applauded; even public transit has commitment issues."; print(s); open(os.path.join(d, 'entry.txt'), 'w').write(s)
+# end
